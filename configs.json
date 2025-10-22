@@ -1,0 +1,11 @@
+{
+  "thingsboardApiEndpoint": "https://ths.usensea.com",
+  "appLinksUrlHost": "ths.usensea.com",
+  "appLinksUrlScheme": "https",
+  "registrationRedirectUrlScheme": "tbscheme",
+  "registrationRedirectUrlHost": "app.pe.thingsboard.org",
+  "androidApplicationId": "com.ubisen.android.app",
+  "androidApplicationName": "Ubisen App",
+  "thingsboardOAuth2CallbackUrlScheme": "com.ubisen.android.app.auth",
+  "thingsboardAndroidAppSecret": "aG9BM3p4RTQwdk9MU3REVlJyTGswdFY2QTAwbHlGdmY1dXZNVUloaW5uRVVUU2NBVlRSZmFjdlhkeGxadmtGbA=="
+}
